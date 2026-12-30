@@ -1,0 +1,500 @@
+﻿規則,類型,檢查內容,決定,原始檔行號,數值
+R1,超出合理範圍,總膽固醇 ≥ 500 mg/dL,改為缺值,1113,totChol=600
+R1,超出合理範圍,總膽固醇 ≥ 500 mg/dL,改為缺值,3162,totChol=696
+R2,極端但可能,收縮壓 ≥ 250 mmHg,保留,483,sysBP=295
+R3,極端但可能,BMI ≥ 50,保留,2659,BMI=56.8
+R3,極端但可能,BMI ≥ 50,保留,3929,BMI=51.28
+R4,極端但可能,心率 < 50 或 > 120 次/分,保留,213,heartRate=48
+R4,極端但可能,心率 < 50 或 > 120 次/分,保留,341,heartRate=140
+R4,極端但可能,心率 < 50 或 > 120 次/分,保留,360,heartRate=130
+R4,極端但可能,心率 < 50 或 > 120 次/分,保留,989,heartRate=48
+R4,極端但可能,心率 < 50 或 > 120 次/分,保留,1024,heartRate=125
+R4,極端但可能,心率 < 50 或 > 120 次/分,保留,1235,heartRate=44
+R4,極端但可能,心率 < 50 或 > 120 次/分,保留,1629,heartRate=47
+R4,極端但可能,心率 < 50 或 > 120 次/分,保留,1846,heartRate=45
+R4,極端但可能,心率 < 50 或 > 120 次/分,保留,2239,heartRate=122
+R4,極端但可能,心率 < 50 或 > 120 次/分,保留,2431,heartRate=48
+R4,極端但可能,心率 < 50 或 > 120 次/分,保留,3144,heartRate=143
+R4,極端但可能,心率 < 50 或 > 120 次/分,保留,3248,heartRate=48
+R4,極端但可能,心率 < 50 或 > 120 次/分,保留,3742,heartRate=45
+R4,極端但可能,心率 < 50 或 > 120 次/分,保留,3864,heartRate=122
+R4,極端但可能,心率 < 50 或 > 120 次/分,保留,3880,heartRate=48
+R4,極端但可能,心率 < 50 或 > 120 次/分,保留,4055,heartRate=125
+R4,極端但可能,心率 < 50 或 > 120 次/分,保留,4072,heartRate=125
+R4,極端但可能,心率 < 50 或 > 120 次/分,保留,4197,heartRate=46
+R5,極端但可能,血糖 < 54 mg/dL,保留,67,glucose=45
+R5,極端但可能,血糖 < 54 mg/dL,保留,798,glucose=45
+R5,極端但可能,血糖 < 54 mg/dL,保留,921,glucose=47
+R5,極端但可能,血糖 < 54 mg/dL,保留,931,glucose=53
+R5,極端但可能,血糖 < 54 mg/dL,保留,1185,glucose=40
+R5,極端但可能,血糖 < 54 mg/dL,保留,1421,glucose=44
+R5,極端但可能,血糖 < 54 mg/dL,保留,1631,glucose=50
+R5,極端但可能,血糖 < 54 mg/dL,保留,1888,glucose=53
+R5,極端但可能,血糖 < 54 mg/dL,保留,2026,glucose=47
+R5,極端但可能,血糖 < 54 mg/dL,保留,2130,glucose=53
+R5,極端但可能,血糖 < 54 mg/dL,保留,2151,glucose=50
+R5,極端但可能,血糖 < 54 mg/dL,保留,2227,glucose=43
+R5,極端但可能,血糖 < 54 mg/dL,保留,2252,glucose=48
+R5,極端但可能,血糖 < 54 mg/dL,保留,2797,glucose=52
+R5,極端但可能,血糖 < 54 mg/dL,保留,2856,glucose=44
+R5,極端但可能,血糖 < 54 mg/dL,保留,3271,glucose=45
+R5,極端但可能,血糖 < 54 mg/dL,保留,3395,glucose=47
+R5,極端但可能,血糖 < 54 mg/dL,保留,3475,glucose=45
+R5,極端但可能,血糖 < 54 mg/dL,保留,3546,glucose=53
+R5,極端但可能,血糖 < 54 mg/dL,保留,3779,glucose=52
+R5,極端但可能,血糖 < 54 mg/dL,保留,3933,glucose=53
+R5,極端但可能,血糖 < 54 mg/dL,保留,3977,glucose=40
+R5,極端但可能,血糖 < 54 mg/dL,保留,4026,glucose=50
+R6,極端但可能,血糖 ≥ 300 mg/dL,保留,1365,glucose=325
+R6,極端但可能,血糖 ≥ 300 mg/dL,保留,2408,glucose=386
+R6,極端但可能,血糖 ≥ 300 mg/dL,保留,2803,glucose=320
+R6,極端但可能,血糖 ≥ 300 mg/dL,保留,2895,glucose=394
+R6,極端但可能,血糖 ≥ 300 mg/dL,保留,2911,glucose=394
+R6,極端但可能,血糖 ≥ 300 mg/dL,保留,3819,glucose=332
+R6,極端但可能,血糖 ≥ 300 mg/dL,保留,3846,glucose=368
+R6,極端但可能,血糖 ≥ 300 mg/dL,保留,3851,glucose=348
+R6,極端但可能,血糖 ≥ 300 mg/dL,保留,3973,glucose=370
+R7,極端但可能,收縮壓減舒張壓 < 20 mmHg,保留,1582,sysBP=111；diaBP=95.5
+R7,極端但可能,收縮壓減舒張壓 < 20 mmHg,保留,3206,sysBP=105；diaBP=86
+R7,極端但可能,收縮壓減舒張壓 < 20 mmHg,保留,3580,sysBP=85；diaBP=70
+R10,遺漏有規律,有抽菸但支數空白,保留,133,currentSmoker=1；cigsPerDay=NA
+R10,遺漏有規律,有抽菸但支數空白,保留,141,currentSmoker=1；cigsPerDay=NA
+R10,遺漏有規律,有抽菸但支數空白,保留,1048,currentSmoker=1；cigsPerDay=NA
+R10,遺漏有規律,有抽菸但支數空白,保留,1294,currentSmoker=1；cigsPerDay=NA
+R10,遺漏有規律,有抽菸但支數空白,保留,1349,currentSmoker=1；cigsPerDay=NA
+R10,遺漏有規律,有抽菸但支數空白,保留,1453,currentSmoker=1；cigsPerDay=NA
+R10,遺漏有規律,有抽菸但支數空白,保留,1499,currentSmoker=1；cigsPerDay=NA
+R10,遺漏有規律,有抽菸但支數空白,保留,1612,currentSmoker=1；cigsPerDay=NA
+R10,遺漏有規律,有抽菸但支數空白,保留,1627,currentSmoker=1；cigsPerDay=NA
+R10,遺漏有規律,有抽菸但支數空白,保留,1872,currentSmoker=1；cigsPerDay=NA
+R10,遺漏有規律,有抽菸但支數空白,保留,1965,currentSmoker=1；cigsPerDay=NA
+R10,遺漏有規律,有抽菸但支數空白,保留,1982,currentSmoker=1；cigsPerDay=NA
+R10,遺漏有規律,有抽菸但支數空白,保留,2407,currentSmoker=1；cigsPerDay=NA
+R10,遺漏有規律,有抽菸但支數空白,保留,2515,currentSmoker=1；cigsPerDay=NA
+R10,遺漏有規律,有抽菸但支數空白,保留,2544,currentSmoker=1；cigsPerDay=NA
+R10,遺漏有規律,有抽菸但支數空白,保留,3023,currentSmoker=1；cigsPerDay=NA
+R10,遺漏有規律,有抽菸但支數空白,保留,3036,currentSmoker=1；cigsPerDay=NA
+R10,遺漏有規律,有抽菸但支數空白,保留,3096,currentSmoker=1；cigsPerDay=NA
+R10,遺漏有規律,有抽菸但支數空白,保留,3108,currentSmoker=1；cigsPerDay=NA
+R10,遺漏有規律,有抽菸但支數空白,保留,3110,currentSmoker=1；cigsPerDay=NA
+R10,遺漏有規律,有抽菸但支數空白,保留,3158,currentSmoker=1；cigsPerDay=NA
+R10,遺漏有規律,有抽菸但支數空白,保留,3179,currentSmoker=1；cigsPerDay=NA
+R10,遺漏有規律,有抽菸但支數空白,保留,3311,currentSmoker=1；cigsPerDay=NA
+R10,遺漏有規律,有抽菸但支數空白,保留,3434,currentSmoker=1；cigsPerDay=NA
+R10,遺漏有規律,有抽菸但支數空白,保留,3581,currentSmoker=1；cigsPerDay=NA
+R10,遺漏有規律,有抽菸但支數空白,保留,3717,currentSmoker=1；cigsPerDay=NA
+R10,遺漏有規律,有抽菸但支數空白,保留,3849,currentSmoker=1；cigsPerDay=NA
+R10,遺漏有規律,有抽菸但支數空白,保留,3926,currentSmoker=1；cigsPerDay=NA
+R10,遺漏有規律,有抽菸但支數空白,保留,3944,currentSmoker=1；cigsPerDay=NA
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,24,prevalentHyp=0；sysBP=148；diaBP=78
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,38,prevalentHyp=0；sysBP=153.5；diaBP=102
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,55,prevalentHyp=0；sysBP=145；diaBP=82.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,61,prevalentHyp=0；sysBP=158；diaBP=102
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,72,prevalentHyp=0；sysBP=164.5；diaBP=76
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,78,prevalentHyp=0；sysBP=155；diaBP=85
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,153,prevalentHyp=0；sysBP=142；diaBP=93
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,191,prevalentHyp=0；sysBP=144.5；diaBP=83.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,199,prevalentHyp=0；sysBP=157；diaBP=82.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,200,prevalentHyp=0；sysBP=170；diaBP=86
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,206,prevalentHyp=0；sysBP=135；diaBP=91
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,207,prevalentHyp=0；sysBP=144；diaBP=78
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,213,prevalentHyp=0；sysBP=143；diaBP=80
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,216,prevalentHyp=0；sysBP=126.5；diaBP=93
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,226,prevalentHyp=0；sysBP=160；diaBP=85
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,227,prevalentHyp=0；sysBP=142；diaBP=89
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,228,prevalentHyp=0；sysBP=135；diaBP=92
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,230,prevalentHyp=0；sysBP=131；diaBP=93
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,235,prevalentHyp=0；sysBP=159；diaBP=90
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,251,prevalentHyp=0；sysBP=200；diaBP=122.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,263,prevalentHyp=0；sysBP=137；diaBP=91
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,264,prevalentHyp=0；sysBP=150；diaBP=81
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,270,prevalentHyp=0；sysBP=134；diaBP=98
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,280,prevalentHyp=0；sysBP=127.5；diaBP=91
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,305,prevalentHyp=0；sysBP=158.5；diaBP=81
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,315,prevalentHyp=0；sysBP=140；diaBP=94
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,318,prevalentHyp=0；sysBP=168；diaBP=98
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,339,prevalentHyp=0；sysBP=143.5；diaBP=89
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,362,prevalentHyp=0；sysBP=146；diaBP=95
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,374,prevalentHyp=0；sysBP=145；diaBP=89
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,377,prevalentHyp=0；sysBP=155；diaBP=82.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,392,prevalentHyp=0；sysBP=146.5；diaBP=83
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,431,prevalentHyp=0；sysBP=152.5；diaBP=97.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,439,prevalentHyp=0；sysBP=141；diaBP=89
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,446,prevalentHyp=0；sysBP=146；diaBP=91
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,476,prevalentHyp=0；sysBP=150；diaBP=96.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,487,prevalentHyp=0；sysBP=145；diaBP=90
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,503,prevalentHyp=0；sysBP=155；diaBP=93
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,517,prevalentHyp=0；sysBP=135；diaBP=95
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,568,prevalentHyp=0；sysBP=165；diaBP=77
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,581,prevalentHyp=0；sysBP=163；diaBP=78
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,604,prevalentHyp=0；sysBP=132；diaBP=91
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,627,prevalentHyp=0；sysBP=123；diaBP=92.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,633,prevalentHyp=0；sysBP=129.5；diaBP=93
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,634,prevalentHyp=0；sysBP=148；diaBP=108
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,641,prevalentHyp=0；sysBP=141；diaBP=93
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,668,prevalentHyp=0；sysBP=136；diaBP=92
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,679,prevalentHyp=0；sysBP=167.5；diaBP=95
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,697,prevalentHyp=0；sysBP=132.5；diaBP=91
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,700,prevalentHyp=0；sysBP=186；diaBP=102
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,710,prevalentHyp=0；sysBP=148；diaBP=84
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,720,prevalentHyp=0；sysBP=141；diaBP=79
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,770,prevalentHyp=0；sysBP=147；diaBP=94
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,774,prevalentHyp=0；sysBP=141；diaBP=102
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,796,prevalentHyp=0；sysBP=130；diaBP=92
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,803,prevalentHyp=0；sysBP=150；diaBP=90
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,824,prevalentHyp=0；sysBP=153；diaBP=60
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,838,prevalentHyp=0；sysBP=128；diaBP=91
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,861,prevalentHyp=0；sysBP=141；diaBP=81
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,867,prevalentHyp=0；sysBP=134；diaBP=92
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,909,prevalentHyp=0；sysBP=129；diaBP=92
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,924,prevalentHyp=0；sysBP=131；diaBP=92
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,974,prevalentHyp=0；sysBP=133；diaBP=91
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,985,prevalentHyp=0；sysBP=149；diaBP=81
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1007,prevalentHyp=0；sysBP=145；diaBP=94
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1009,prevalentHyp=0；sysBP=142；diaBP=94
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1011,prevalentHyp=0；sysBP=142；diaBP=82.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1013,prevalentHyp=0；sysBP=148；diaBP=81
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1022,prevalentHyp=0；sysBP=136.5；diaBP=95
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1038,prevalentHyp=0；sysBP=142；diaBP=90
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1066,prevalentHyp=0；sysBP=141.5；diaBP=82
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1067,prevalentHyp=0；sysBP=129.5；diaBP=92.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1074,prevalentHyp=0；sysBP=139；diaBP=91
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1075,prevalentHyp=0；sysBP=153；diaBP=93
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1084,prevalentHyp=0；sysBP=144；diaBP=86
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1114,prevalentHyp=0；sysBP=143.5；diaBP=89
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1126,prevalentHyp=0；sysBP=138；diaBP=92
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1131,prevalentHyp=0；sysBP=154.5；diaBP=103.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1154,prevalentHyp=0；sysBP=145；diaBP=77
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1157,prevalentHyp=0；sysBP=148；diaBP=85
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1161,prevalentHyp=0；sysBP=144；diaBP=91
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1182,prevalentHyp=0；sysBP=145；diaBP=87.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1203,prevalentHyp=0；sysBP=138；diaBP=92
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1240,prevalentHyp=0；sysBP=156.5；diaBP=105
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1248,prevalentHyp=0；sysBP=148；diaBP=100
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1268,prevalentHyp=0；sysBP=143；diaBP=104
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1270,prevalentHyp=0；sysBP=160；diaBP=96
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1273,prevalentHyp=0；sysBP=146；diaBP=95
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1336,prevalentHyp=0；sysBP=128；diaBP=94
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1338,prevalentHyp=0；sysBP=151；diaBP=94
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1362,prevalentHyp=0；sysBP=145；diaBP=89
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1366,prevalentHyp=0；sysBP=144；diaBP=88
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1368,prevalentHyp=0；sysBP=149.5；diaBP=78
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1411,prevalentHyp=0；sysBP=143；diaBP=87
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1416,prevalentHyp=0；sysBP=142；diaBP=85.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1417,prevalentHyp=0；sysBP=142；diaBP=88
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1463,prevalentHyp=0；sysBP=139；diaBP=93
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1465,prevalentHyp=0；sysBP=125.5；diaBP=94
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1476,prevalentHyp=0；sysBP=156；diaBP=96
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1479,prevalentHyp=0；sysBP=137.5；diaBP=92
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1488,prevalentHyp=0；sysBP=141；diaBP=92
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1509,prevalentHyp=0；sysBP=143；diaBP=94.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1514,prevalentHyp=0；sysBP=146；diaBP=78
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1515,prevalentHyp=0；sysBP=143.5；diaBP=90
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1549,prevalentHyp=0；sysBP=138；diaBP=91
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1568,prevalentHyp=0；sysBP=144；diaBP=90
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1587,prevalentHyp=0；sysBP=140；diaBP=93
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1602,prevalentHyp=0；sysBP=142；diaBP=76
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1605,prevalentHyp=0；sysBP=187；diaBP=95.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1608,prevalentHyp=0；sysBP=147；diaBP=97
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1686,prevalentHyp=0；sysBP=146；diaBP=91
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1708,prevalentHyp=0；sysBP=149.5；diaBP=95
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1715,prevalentHyp=0；sysBP=146.5；diaBP=97
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1720,prevalentHyp=0；sysBP=145.5；diaBP=82
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1722,prevalentHyp=0；sysBP=150；diaBP=77
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1740,prevalentHyp=0；sysBP=141；diaBP=83.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1746,prevalentHyp=0；sysBP=142；diaBP=96
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1763,prevalentHyp=0；sysBP=161；diaBP=97
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1775,prevalentHyp=0；sysBP=150.5；diaBP=98
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1789,prevalentHyp=0；sysBP=147；diaBP=88
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1806,prevalentHyp=0；sysBP=155；diaBP=89
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1813,prevalentHyp=0；sysBP=131；diaBP=92
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1817,prevalentHyp=0；sysBP=149；diaBP=96
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1844,prevalentHyp=0；sysBP=156；diaBP=91
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1864,prevalentHyp=0；sysBP=137；diaBP=91
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1867,prevalentHyp=0；sysBP=155；diaBP=93.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1871,prevalentHyp=0；sysBP=152；diaBP=96.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1886,prevalentHyp=0；sysBP=144；diaBP=91
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1891,prevalentHyp=0；sysBP=146；diaBP=94.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1920,prevalentHyp=0；sysBP=147；diaBP=96
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1928,prevalentHyp=0；sysBP=141.5；diaBP=87
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1930,prevalentHyp=0；sysBP=129；diaBP=91.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1934,prevalentHyp=0；sysBP=151.5；diaBP=82.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1941,prevalentHyp=0；sysBP=142；diaBP=84
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1951,prevalentHyp=0；sysBP=145；diaBP=90
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,1962,prevalentHyp=0；sysBP=142；diaBP=83
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2020,prevalentHyp=0；sysBP=126；diaBP=91
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2022,prevalentHyp=0；sysBP=142；diaBP=91
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2038,prevalentHyp=0；sysBP=150；diaBP=93
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2041,prevalentHyp=0；sysBP=126；diaBP=91
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2057,prevalentHyp=0；sysBP=146.5；diaBP=82
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2083,prevalentHyp=0；sysBP=126.5；diaBP=91.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2089,prevalentHyp=0；sysBP=141；diaBP=90
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2113,prevalentHyp=0；sysBP=144.5；diaBP=88.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2117,prevalentHyp=0；sysBP=146；diaBP=76
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2122,prevalentHyp=0；sysBP=148；diaBP=80
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2123,prevalentHyp=0；sysBP=137；diaBP=93
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2130,prevalentHyp=0；sysBP=146；diaBP=77
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2135,prevalentHyp=0；sysBP=169.5；diaBP=104.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2140,prevalentHyp=0；sysBP=144；diaBP=110
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2146,prevalentHyp=0；sysBP=129；diaBP=94
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2147,prevalentHyp=0；sysBP=149.5；diaBP=85
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2155,prevalentHyp=0；sysBP=146.5；diaBP=80
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2157,prevalentHyp=0；sysBP=130；diaBP=95
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2163,prevalentHyp=0；sysBP=130；diaBP=95
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2177,prevalentHyp=0；sysBP=150；diaBP=88
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2191,prevalentHyp=0；sysBP=130；diaBP=91
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2228,prevalentHyp=0；sysBP=142.5；diaBP=74.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2240,prevalentHyp=0；sysBP=145；diaBP=92.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2242,prevalentHyp=0；sysBP=138；diaBP=97
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2273,prevalentHyp=0；sysBP=133；diaBP=96
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2326,prevalentHyp=0；sysBP=145；diaBP=85
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2336,prevalentHyp=0；sysBP=150；diaBP=93
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2353,prevalentHyp=0；sysBP=146；diaBP=106
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2375,prevalentHyp=0；sysBP=144；diaBP=88
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2381,prevalentHyp=0；sysBP=166；diaBP=96
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2382,prevalentHyp=0；sysBP=136；diaBP=96
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2386,prevalentHyp=0；sysBP=132.5；diaBP=92
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2387,prevalentHyp=0；sysBP=142；diaBP=85
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2410,prevalentHyp=0；sysBP=150；diaBP=89
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2419,prevalentHyp=0；sysBP=147.5；diaBP=72.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2423,prevalentHyp=0；sysBP=141；diaBP=82.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2473,prevalentHyp=0；sysBP=136；diaBP=94
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2480,prevalentHyp=0；sysBP=146；diaBP=92
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2489,prevalentHyp=0；sysBP=141；diaBP=84.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2492,prevalentHyp=0；sysBP=141；diaBP=77.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2572,prevalentHyp=0；sysBP=161；diaBP=102
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2590,prevalentHyp=0；sysBP=142；diaBP=92
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2600,prevalentHyp=0；sysBP=144；diaBP=82
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2653,prevalentHyp=0；sysBP=143.5；diaBP=90
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2661,prevalentHyp=0；sysBP=145；diaBP=88
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2673,prevalentHyp=0；sysBP=142；diaBP=84
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2683,prevalentHyp=0；sysBP=146.5；diaBP=71
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2691,prevalentHyp=0；sysBP=142；diaBP=90.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2700,prevalentHyp=0；sysBP=148；diaBP=95
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2719,prevalentHyp=0；sysBP=143；diaBP=76
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2723,prevalentHyp=0；sysBP=142；diaBP=80
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2733,prevalentHyp=0；sysBP=165；diaBP=112
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2747,prevalentHyp=0；sysBP=156；diaBP=86
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2752,prevalentHyp=0；sysBP=132；diaBP=94
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2759,prevalentHyp=0；sysBP=150；diaBP=85
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2802,prevalentHyp=0；sysBP=147；diaBP=82
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2808,prevalentHyp=0；sysBP=146；diaBP=89
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2845,prevalentHyp=0；sysBP=141；diaBP=85
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2848,prevalentHyp=0；sysBP=140；diaBP=92
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2887,prevalentHyp=0；sysBP=152.5；diaBP=87.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2938,prevalentHyp=0；sysBP=191；diaBP=97
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2948,prevalentHyp=0；sysBP=148.5；diaBP=90
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,2966,prevalentHyp=0；sysBP=145；diaBP=67
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3021,prevalentHyp=0；sysBP=147；diaBP=89
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3022,prevalentHyp=0；sysBP=148；diaBP=103
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3034,prevalentHyp=0；sysBP=141；diaBP=76
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3039,prevalentHyp=0；sysBP=142；diaBP=93
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3075,prevalentHyp=0；sysBP=133；diaBP=92
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3078,prevalentHyp=0；sysBP=139；diaBP=96
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3084,prevalentHyp=0；sysBP=127.5；diaBP=92
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3107,prevalentHyp=0；sysBP=147.5；diaBP=86.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3120,prevalentHyp=0；sysBP=128.5；diaBP=96
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3137,prevalentHyp=0；sysBP=144；diaBP=91
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3142,prevalentHyp=0；sysBP=140；diaBP=94
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3144,prevalentHyp=0；sysBP=133；diaBP=94
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3180,prevalentHyp=0；sysBP=131；diaBP=93
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3193,prevalentHyp=0；sysBP=150；diaBP=88
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3209,prevalentHyp=0；sysBP=136.5；diaBP=92.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3215,prevalentHyp=0；sysBP=154；diaBP=91
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3216,prevalentHyp=0；sysBP=199.5；diaBP=107
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3226,prevalentHyp=0；sysBP=124；diaBP=92
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3242,prevalentHyp=0；sysBP=134；diaBP=92
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3246,prevalentHyp=0；sysBP=146；diaBP=92
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3281,prevalentHyp=0；sysBP=142；diaBP=94
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3292,prevalentHyp=0；sysBP=155；diaBP=92
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3310,prevalentHyp=0；sysBP=138；diaBP=91
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3340,prevalentHyp=0；sysBP=143；diaBP=87
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3344,prevalentHyp=0；sysBP=133.5；diaBP=92
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3361,prevalentHyp=0；sysBP=144.5；diaBP=91.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3372,prevalentHyp=0；sysBP=143.5；diaBP=93
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3377,prevalentHyp=0；sysBP=144；diaBP=95
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3379,prevalentHyp=0；sysBP=133；diaBP=93
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3382,prevalentHyp=0；sysBP=141；diaBP=88
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3396,prevalentHyp=0；sysBP=140；diaBP=94
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3409,prevalentHyp=0；sysBP=150.5；diaBP=87
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3416,prevalentHyp=0；sysBP=153；diaBP=87
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3447,prevalentHyp=0；sysBP=146；diaBP=92
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3490,prevalentHyp=0；sysBP=144；diaBP=89
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3496,prevalentHyp=0；sysBP=155；diaBP=90
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3514,prevalentHyp=0；sysBP=156；diaBP=95
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3531,prevalentHyp=0；sysBP=143.5；diaBP=77.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3567,prevalentHyp=0；sysBP=154；diaBP=80
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3582,prevalentHyp=0；sysBP=169；diaBP=111
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3587,prevalentHyp=0；sysBP=146；diaBP=89
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3621,prevalentHyp=0；sysBP=143；diaBP=75
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3625,prevalentHyp=0；sysBP=146.5；diaBP=79
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3629,prevalentHyp=0；sysBP=147.5；diaBP=95
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3639,prevalentHyp=0；sysBP=134；diaBP=93
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3640,prevalentHyp=0；sysBP=118；diaBP=92
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3641,prevalentHyp=0；sysBP=142.5；diaBP=85
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3644,prevalentHyp=0；sysBP=136；diaBP=95.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3653,prevalentHyp=0；sysBP=142；diaBP=84
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3661,prevalentHyp=0；sysBP=141；diaBP=93
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3679,prevalentHyp=0；sysBP=134.5；diaBP=90.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3680,prevalentHyp=0；sysBP=132；diaBP=91
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3683,prevalentHyp=0；sysBP=145；diaBP=100
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3697,prevalentHyp=0；sysBP=147.5；diaBP=88
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3705,prevalentHyp=0；sysBP=145；diaBP=95
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3779,prevalentHyp=0；sysBP=141；diaBP=81
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3815,prevalentHyp=0；sysBP=129；diaBP=93
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3820,prevalentHyp=0；sysBP=129；diaBP=94
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3832,prevalentHyp=0；sysBP=156.5；diaBP=93
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3867,prevalentHyp=0；sysBP=157；diaBP=98
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3875,prevalentHyp=0；sysBP=135；diaBP=95
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3906,prevalentHyp=0；sysBP=173；diaBP=88
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3913,prevalentHyp=0；sysBP=141；diaBP=89
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3959,prevalentHyp=0；sysBP=141；diaBP=100
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3964,prevalentHyp=0；sysBP=161；diaBP=90
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,3979,prevalentHyp=0；sysBP=157；diaBP=94
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,4007,prevalentHyp=0；sysBP=142；diaBP=87
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,4046,prevalentHyp=0；sysBP=129.5；diaBP=93.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,4050,prevalentHyp=0；sysBP=148；diaBP=95
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,4051,prevalentHyp=0；sysBP=150；diaBP=74
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,4070,prevalentHyp=0；sysBP=133.5；diaBP=97.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,4099,prevalentHyp=0；sysBP=152；diaBP=82
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,4106,prevalentHyp=0；sysBP=142；diaBP=86
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,4113,prevalentHyp=0；sysBP=141；diaBP=80
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,4115,prevalentHyp=0；sysBP=142；diaBP=68
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,4118,prevalentHyp=0；sysBP=149；diaBP=83
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,4123,prevalentHyp=0；sysBP=145；diaBP=96
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,4129,prevalentHyp=0；sysBP=155；diaBP=80
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,4131,prevalentHyp=0；sysBP=147.5；diaBP=87.5
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,4136,prevalentHyp=0；sysBP=134；diaBP=96
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,4205,prevalentHyp=0；sysBP=146；diaBP=84
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,4206,prevalentHyp=0；sysBP=142；diaBP=72
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,4210,prevalentHyp=0；sysBP=152；diaBP=76
+R12,欄位矛盾,標記沒有高血壓，但血壓 > 140 或 > 90,保留,4215,prevalentHyp=0；sysBP=141；diaBP=95
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,77,prevalentHyp=1；sysBP=138.5；diaBP=85；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,112,prevalentHyp=1；sysBP=139；diaBP=80；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,117,prevalentHyp=1；sysBP=127；diaBP=82；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,217,prevalentHyp=1；sysBP=139.5；diaBP=75；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,248,prevalentHyp=1；sysBP=133；diaBP=83；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,359,prevalentHyp=1；sysBP=127.5；diaBP=83；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,383,prevalentHyp=1；sysBP=125；diaBP=80；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,385,prevalentHyp=1；sysBP=135；diaBP=85；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,389,prevalentHyp=1；sysBP=124；diaBP=87；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,434,prevalentHyp=1；sysBP=117.5；diaBP=80；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,513,prevalentHyp=1；sysBP=132.5；diaBP=81；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,559,prevalentHyp=1；sysBP=130；diaBP=85；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,651,prevalentHyp=1；sysBP=134；diaBP=84；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,744,prevalentHyp=1；sysBP=126；diaBP=80；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,846,prevalentHyp=1；sysBP=132；diaBP=84；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,970,prevalentHyp=1；sysBP=137；diaBP=88；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,981,prevalentHyp=1；sysBP=132；diaBP=75；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,991,prevalentHyp=1；sysBP=122；diaBP=80；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,1035,prevalentHyp=1；sysBP=122；diaBP=83；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,1137,prevalentHyp=1；sysBP=130；diaBP=80；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,1172,prevalentHyp=1；sysBP=138；diaBP=76；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,1243,prevalentHyp=1；sysBP=128；diaBP=69；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,1306,prevalentHyp=1；sysBP=125；diaBP=89；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,1314,prevalentHyp=1；sysBP=128；diaBP=87；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,1432,prevalentHyp=1；sysBP=123；diaBP=72；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,1474,prevalentHyp=1；sysBP=125；diaBP=82；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,1520,prevalentHyp=1；sysBP=129；diaBP=81；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,1624,prevalentHyp=1；sysBP=132；diaBP=84.5；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,1634,prevalentHyp=1；sysBP=114；diaBP=79；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,1640,prevalentHyp=1；sysBP=129；diaBP=85；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,1664,prevalentHyp=1；sysBP=139；diaBP=75；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,1705,prevalentHyp=1；sysBP=133.5；diaBP=81.5；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,1731,prevalentHyp=1；sysBP=135；diaBP=80；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,1788,prevalentHyp=1；sysBP=132；diaBP=84；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,1814,prevalentHyp=1；sysBP=135；diaBP=88；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,1820,prevalentHyp=1；sysBP=130；diaBP=83；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,1823,prevalentHyp=1；sysBP=132.5；diaBP=85；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,1845,prevalentHyp=1；sysBP=127；diaBP=83；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,1876,prevalentHyp=1；sysBP=137；diaBP=85；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,1968,prevalentHyp=1；sysBP=139；diaBP=80；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,2028,prevalentHyp=1；sysBP=111；diaBP=84；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,2076,prevalentHyp=1；sysBP=136；diaBP=85；BPMeds=NA
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,2131,prevalentHyp=1；sysBP=133；diaBP=83；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,2175,prevalentHyp=1；sysBP=139；diaBP=78；BPMeds=NA
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,2196,prevalentHyp=1；sysBP=128；diaBP=83；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,2266,prevalentHyp=1；sysBP=132；diaBP=86；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,2334,prevalentHyp=1；sysBP=122；diaBP=87.5；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,2376,prevalentHyp=1；sysBP=133；diaBP=87；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,2399,prevalentHyp=1；sysBP=136；diaBP=88；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,2425,prevalentHyp=1；sysBP=126；diaBP=85；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,2449,prevalentHyp=1；sysBP=129.5；diaBP=82.5；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,2499,prevalentHyp=1；sysBP=137.5；diaBP=72.5；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,2523,prevalentHyp=1；sysBP=110；diaBP=79；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,2603,prevalentHyp=1；sysBP=129；diaBP=84；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,2605,prevalentHyp=1；sysBP=125；diaBP=72.5；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,2609,prevalentHyp=1；sysBP=133；diaBP=77；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,2657,prevalentHyp=1；sysBP=139；diaBP=80；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,2737,prevalentHyp=1；sysBP=127；diaBP=84；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,2740,prevalentHyp=1；sysBP=139；diaBP=74；BPMeds=NA
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,2796,prevalentHyp=1；sysBP=138；diaBP=78；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,2822,prevalentHyp=1；sysBP=132；diaBP=80；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,2856,prevalentHyp=1；sysBP=111；diaBP=72；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,2995,prevalentHyp=1；sysBP=122；diaBP=83；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3001,prevalentHyp=1；sysBP=127；diaBP=80；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3003,prevalentHyp=1；sysBP=115；diaBP=76；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3010,prevalentHyp=1；sysBP=132；diaBP=86；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3024,prevalentHyp=1；sysBP=120.5；diaBP=80.5；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3067,prevalentHyp=1；sysBP=130；diaBP=86.5；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3071,prevalentHyp=1；sysBP=138.5；diaBP=77.5；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3094,prevalentHyp=1；sysBP=133；diaBP=89；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3098,prevalentHyp=1；sysBP=139；diaBP=83；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3109,prevalentHyp=1；sysBP=130；diaBP=73.5；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3153,prevalentHyp=1；sysBP=132；diaBP=86；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3204,prevalentHyp=1；sysBP=128；diaBP=80；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3273,prevalentHyp=1；sysBP=121；diaBP=85；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3385,prevalentHyp=1；sysBP=128.5；diaBP=87.5；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3429,prevalentHyp=1；sysBP=119；diaBP=66；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3452,prevalentHyp=1；sysBP=128；diaBP=87；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3458,prevalentHyp=1；sysBP=139；diaBP=88；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3507,prevalentHyp=1；sysBP=98；diaBP=60；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3539,prevalentHyp=1；sysBP=139；diaBP=81.5；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3597,prevalentHyp=1；sysBP=135；diaBP=84；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3602,prevalentHyp=1；sysBP=122.5；diaBP=80；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3603,prevalentHyp=1；sysBP=133；diaBP=72；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3694,prevalentHyp=1；sysBP=114；diaBP=75；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3707,prevalentHyp=1；sysBP=135；diaBP=86；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3728,prevalentHyp=1；sysBP=120；diaBP=84；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3761,prevalentHyp=1；sysBP=122.5；diaBP=84；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3771,prevalentHyp=1；sysBP=126；diaBP=82；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3792,prevalentHyp=1；sysBP=136；diaBP=87；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3805,prevalentHyp=1；sysBP=137；diaBP=87；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3818,prevalentHyp=1；sysBP=126；diaBP=84；BPMeds=NA
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3835,prevalentHyp=1；sysBP=127；diaBP=66.5；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3865,prevalentHyp=1；sysBP=111；diaBP=80；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3897,prevalentHyp=1；sysBP=139；diaBP=75；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3899,prevalentHyp=1；sysBP=128；diaBP=88；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,3927,prevalentHyp=1；sysBP=109；diaBP=82；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,4001,prevalentHyp=1；sysBP=133；diaBP=84；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,4087,prevalentHyp=1；sysBP=121；diaBP=81；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,4098,prevalentHyp=1；sysBP=136；diaBP=80；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,4105,prevalentHyp=1；sysBP=123；diaBP=80；BPMeds=0
+R13,欄位矛盾,標記有高血壓，但血壓 < 140 且 < 90，也沒有用藥紀錄,保留,4128,prevalentHyp=1；sysBP=124；diaBP=84；BPMeds=0
+R14,欄位矛盾,標記沒有糖尿病，但血糖 ≥ 126 mg/dL,保留,214,diabetes=0；glucose=132
+R14,欄位矛盾,標記沒有糖尿病，但血糖 ≥ 126 mg/dL,保留,392,diabetes=0；glucose=140
+R14,欄位矛盾,標記沒有糖尿病，但血糖 ≥ 126 mg/dL,保留,606,diabetes=0；glucose=126
+R14,欄位矛盾,標記沒有糖尿病，但血糖 ≥ 126 mg/dL,保留,745,diabetes=0；glucose=137
+R14,欄位矛盾,標記沒有糖尿病，但血糖 ≥ 126 mg/dL,保留,758,diabetes=0；glucose=127
+R14,欄位矛盾,標記沒有糖尿病，但血糖 ≥ 126 mg/dL,保留,967,diabetes=0；glucose=163
+R14,欄位矛盾,標記沒有糖尿病，但血糖 ≥ 126 mg/dL,保留,1046,diabetes=0；glucose=145
+R14,欄位矛盾,標記沒有糖尿病，但血糖 ≥ 126 mg/dL,保留,1190,diabetes=0；glucose=126
+R14,欄位矛盾,標記沒有糖尿病，但血糖 ≥ 126 mg/dL,保留,1458,diabetes=0；glucose=156
+R14,欄位矛盾,標記沒有糖尿病，但血糖 ≥ 126 mg/dL,保留,1983,diabetes=0；glucose=136
+R14,欄位矛盾,標記沒有糖尿病，但血糖 ≥ 126 mg/dL,保留,2002,diabetes=0；glucose=127
+R14,欄位矛盾,標記沒有糖尿病，但血糖 ≥ 126 mg/dL,保留,2038,diabetes=0；glucose=131
+R14,欄位矛盾,標記沒有糖尿病，但血糖 ≥ 126 mg/dL,保留,2273,diabetes=0；glucose=126
+R14,欄位矛盾,標記沒有糖尿病，但血糖 ≥ 126 mg/dL,保留,2418,diabetes=0；glucose=127
+R14,欄位矛盾,標記沒有糖尿病，但血糖 ≥ 126 mg/dL,保留,2808,diabetes=0；glucose=132
+R14,欄位矛盾,標記沒有糖尿病，但血糖 ≥ 126 mg/dL,保留,2826,diabetes=0；glucose=140
+R14,欄位矛盾,標記沒有糖尿病，但血糖 ≥ 126 mg/dL,保留,2872,diabetes=0；glucose=137
+R14,欄位矛盾,標記沒有糖尿病，但血糖 ≥ 126 mg/dL,保留,3081,diabetes=0；glucose=130
+R14,欄位矛盾,標記沒有糖尿病，但血糖 ≥ 126 mg/dL,保留,3157,diabetes=0；glucose=142
+R14,欄位矛盾,標記沒有糖尿病，但血糖 ≥ 126 mg/dL,保留,3311,diabetes=0；glucose=135
+R14,欄位矛盾,標記沒有糖尿病，但血糖 ≥ 126 mg/dL,保留,3559,diabetes=0；glucose=129
+R14,欄位矛盾,標記沒有糖尿病，但血糖 ≥ 126 mg/dL,保留,3586,diabetes=0；glucose=137
+R15,欄位矛盾,標記有糖尿病，但血糖 < 70 mg/dL,保留,58,diabetes=1；glucose=55
+R15,欄位矛盾,標記有糖尿病，但血糖 < 70 mg/dL,保留,1167,diabetes=1；glucose=63
+R15,欄位矛盾,標記有糖尿病，但血糖 < 70 mg/dL,保留,1342,diabetes=1；glucose=66
+R15,欄位矛盾,標記有糖尿病，但血糖 < 70 mg/dL,保留,2026,diabetes=1；glucose=47
+R15,欄位矛盾,標記有糖尿病，但血糖 < 70 mg/dL,保留,3205,diabetes=1；glucose=57
