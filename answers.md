@@ -72,6 +72,11 @@ CV 只進步 0.0018，比各 fold 之間的差異還小，所以不能說 autore
 - 專案網址：<https://github.com/Luyicheng526/framingham-vibe-coding>
 - 實驗分支：<https://github.com/Luyicheng526/framingham-vibe-coding/tree/experiment/autoresearch>
 
+## 加分題　講義與 draft PR
+
+- PR：<https://github.com/Luyicheng526/framingham-vibe-coding/pull/1>（分支 `docs/handout`，講義在 `handout/教學講義.md`）
+- 為什麼不直接推到 main：main 是老師會看、網頁也直接發布的正式版本。先放在分支並開 draft PR，可以逐行檢查、留言討論，有問題就在分支上修，確認沒問題才合併。
+
 ## 反思
 
 （這一段請自己寫。`logs/執行紀錄.md` 裡「出過的錯」和「核對」記了實際發生的事，可以當素材。）
