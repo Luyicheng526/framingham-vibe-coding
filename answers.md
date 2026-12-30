@@ -60,3 +60,18 @@ CV 只進步 0.0018，比各 fold 之間的差異還小，所以不能說 autore
 因為補值要用到其他人的資料。例如用中位數補血糖，如果在切開之前算，中位數就包含了 test 的人，等於訓練時偷看了考題，這叫資料洩漏，會讓分數不可信。正確做法是先切開，只用 train 算出中位數，再拿同一個數字去補 test。本專案把補值放在 Pipeline 裡，交叉驗證的每個 fold 也各自只用當下的訓練部分計算。
 
 第 2 題把 600、696 改成缺值是在切開之前做的，這沒有洩漏問題，因為用的是固定界線（≥ 500），沒有用 test 的資料計算任何數字。
+
+## 第 4 題　最終互動網頁報告
+
+報告：<https://luyicheng526.github.io/framingham-vibe-coding/>（檔案 [docs/index.html](docs/index.html)，程式 `src/q4_report.py`）
+
+依序分成四章：資料檢視、清理前後、autoresearch 各輪、test 結果。每張圖表下方都有產生程式（檔名與行號，連到 GitHub）、怎麼看、結論。互動功能有章節切換、欄位下拉選單、輪次篩選和滑鼠提示。報告裡的分析數字都由程式從 `results/` 和 autoresearch 紀錄讀進來。
+
+## 第 5 題　GitHub
+
+- 專案網址：<https://github.com/Luyicheng526/framingham-vibe-coding>
+- 實驗分支：<https://github.com/Luyicheng526/framingham-vibe-coding/tree/experiment/autoresearch>
+
+## 反思
+
+（這一段請自己寫。`logs/執行紀錄.md` 裡「出過的錯」和「核對」記了實際發生的事，可以當素材。）
