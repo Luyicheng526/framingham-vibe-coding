@@ -1,0 +1,11 @@
+# metric_direction: higher_is_better
+iteration	timestamp	commit	metric	delta	guard	guard-metric	status	description
+0	2026-12-30T16:56:01	d1db86c	0.735731	+0.000000	pass	-	baseline	基準：中位數補值＋標準化＋logistic regression
+1	2026-12-30T16:56:05	26b4e24	0.736350	+0.000619	pass	-	keep	加強正則化（C 由 1 改為 0.03），減少過度配適
+2	2026-12-30T16:56:20	409b4c4	0.726432	-0.009918	pass	-	discard	換成梯度提升樹（可學非線性與交互作用）
+3	2026-12-30T16:56:38	3ac2828	0.723674	-0.012676	pass	-	discard	連續欄位改用 spline 平滑曲線，允許非直線關係
+4	2026-12-30T16:56:48	0a00103	0.736040	-0.000310	pass	-	discard	所有欄位先取 log，降低極端值的影響
+5	2026-12-30T16:57:00	0873ec9	0.737571	+0.001221	pass	-	keep	logistic regression 與極端隨機樹的預測機率取平均
+6	2026-12-30T16:57:09	24fee81	0.736890	-0.000681	pass	-	discard	極端隨機樹每片葉子至少人數 15 改為 30，讓樹更保守
+7	2026-12-30T16:57:28	b807ce9	0.737116	-0.000455	pass	-	discard	logistic regression 加入年齡×收縮壓、年齡×支數、性別×支數
+8	2026-12-30T16:57:40	d38c6ea	0.736398	-0.001173	pass	-	discard	再加入第三個模型：梯度提升樹，一起取平均
