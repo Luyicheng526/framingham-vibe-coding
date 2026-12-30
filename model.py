@@ -19,6 +19,6 @@ def 建立模型():
     )
     樹 = make_pipeline(
         SimpleImputer(strategy="median"),
-        ExtraTreesClassifier(n_estimators=400, min_samples_leaf=15, max_features=0.5, random_state=42, n_jobs=-1),
+        ExtraTreesClassifier(n_estimators=400, min_samples_leaf=30, max_features=0.5, random_state=42, n_jobs=-1),
     )
     return VotingClassifier([("logistic", 直線), ("trees", 樹)], voting="soft")
