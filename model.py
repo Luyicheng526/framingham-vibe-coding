@@ -14,5 +14,5 @@ def 建立模型():
     return make_pipeline(
         SimpleImputer(strategy="median"),
         StandardScaler(),
-        LogisticRegression(max_iter=1000),
+        LogisticRegression(C=0.03, max_iter=1000),
     )
