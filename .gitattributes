@@ -1,0 +1,4 @@
+# 資料檔一個位元組都不能變，所以不讓 git 自動轉換換行符號
+*.csv -text
+* text=auto eol=lf
+*.csv -text
