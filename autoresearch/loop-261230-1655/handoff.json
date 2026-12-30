@@ -1,0 +1,22 @@
+{
+ "version": "2.1.0",
+ "source": "loop",
+ "timestamp": "2026-12-30T16:57:40",
+ "status": "BOUNDED",
+ "results_tsv": "autoresearch/loop-261230-1655/loop-results.tsv",
+ "findings": [
+  "基準 0.735731，最佳 0.737571（第 5 輪）",
+  "保留第 1、5 輪；放棄第 2、3、4、6、7、8 輪",
+  "test set 未使用"
+ ],
+ "config": {
+  "goal": "提高預測 TenYearCHD 模型的 5-fold CV AUC",
+  "scope": "model.py",
+  "metric": "5-fold CV 平均 AUC",
+  "direction": "higher_is_better",
+  "verify": "python evaluate.py",
+  "guard": "python guard.py",
+  "iterations": 8,
+  "flags": "--no-fork"
+ }
+}
