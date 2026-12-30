@@ -7,12 +7,7 @@ from sklearn.ensemble import ExtraTreesClassifier, VotingClassifier
 from sklearn.impute import SimpleImputer
 from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import make_pipeline
-from sklearn.preprocessing import FunctionTransformer, StandardScaler
-
-
-def 加交互作用(X):
-    """加上三個醫學上合理的組合：年齡×收縮壓、年齡×支數、性別×支數（輸入已標準化）。"""
-    return X.assign(age_sysBP=X.age * X.sysBP, age_cigs=X.age * X.cigsPerDay, male_cigs=X.male * X.cigsPerDay)
+from sklearn.preprocessing import StandardScaler
 
 
 def 建立模型():
@@ -20,9 +15,8 @@ def 建立模型():
     直線 = make_pipeline(
         SimpleImputer(strategy="median"),
         StandardScaler(),
-        FunctionTransformer(加交互作用),
         LogisticRegression(C=0.03, max_iter=1000),
-    ).set_output(transform="pandas")
+    )
     樹 = make_pipeline(
         SimpleImputer(strategy="median"),
         ExtraTreesClassifier(n_estimators=400, min_samples_leaf=15, max_features=0.5, random_state=42, n_jobs=-1),
